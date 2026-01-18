@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>将棋ゲーム</title>
+  <link rel="stylesheet" href="indexstyle.css">
+</head>
+<body>
+  <div id="menu">
+    <h1>将棋ゲーム</h1>
+    <button onclick="startPlayerVsPlayer()">プレイヤー同士の対戦</button>
+    <button onclick="startCpuVsPlayer()">CPU戦</button>
+  </div>
+
+  <script>
+    function startPlayerVsPlayer() {
+      // プレイヤー同士の対戦モードを開始
+      window.location.href = "player_vs_player.html"; // これをプレイヤー同士の対戦用HTMLファイルに変更
+    }
+
+    function startCpuVsPlayer() {
+      // CPU戦モードを開始
+      window.location.href = "cpu_vs_player.html"; // このファイルは後で作成します
+    }
+  </script>
+</body>
+</html>
+
